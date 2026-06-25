@@ -1,0 +1,29 @@
+﻿{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff)",
+      "Bash(git diff --staged)",
+      "Bash(git log *)",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(npm run preview)",
+      "Bash(npm run lint)",
+      "Bash(npm run typecheck)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./tarot-mvp/.env)",
+      "Read(./tarot-mvp/.env.*)",
+      "Read(./secrets/**)",
+      "Read(./tarot-mvp/secrets/**)",
+      "Bash(git push --force*)",
+      "Bash(git reset --hard*)",
+      "Bash(rm -rf *)",
+      "Bash(del /s *)",
+      "Bash(rmdir /s *)"
+    ]
+  }
+}
